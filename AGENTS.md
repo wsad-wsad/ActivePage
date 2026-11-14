@@ -2,9 +2,9 @@
 - Short, concise, technical. No emojis, no fluff.
 - Answer questions first, then act.
 - Explicitly agree/disagree before explaining changes.
+- Ask the user if you have something unsure about the user instruction
 # Architecture
 - Before writing any code, explicitly describe the architecture you propose and wait for the user's approval.
-- If the user has already specified the architecture, follow it exactly instead of proposing an alternative.
 - If you believe a different architecture would be be better, explain why and ask for confirmation before deviating from the user's design.
 # Code Quality
 - Read files fully before wide changes; don't rely on search snippets.
