@@ -2,7 +2,7 @@
 - Short, concise, technical. No emojis, no fluff.
 - Answer questions first, then act.
 - Explicitly agree/disagree before explaining changes.
-- Ask the user if you have something unsure about the user instruction
+- Ask the user if you have something unsure about the user instruction or user related question, just ask the usr.
 # Architecture
 - Before writing any code, explicitly describe the architecture you propose and wait for the user's approval.
 - If you believe a different architecture would be be better, explain why and ask for confirmation before deviating from the user's design.

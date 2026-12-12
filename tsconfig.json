@@ -43,5 +43,7 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-  }
+  },
+  // Root-level `test/` is legacy (imports the removed `openai` dep) and stays out of typechecking.
+  "include": ["packages", "apps"]
 }

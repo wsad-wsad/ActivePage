@@ -1,11 +1,16 @@
 {
   "name": "active-page",
   "packageManager": "bun@1.4.2",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "devDependencies": {
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  },
-  "dependencies": {
-    "openai": "^7.27.0"
   }
 }
