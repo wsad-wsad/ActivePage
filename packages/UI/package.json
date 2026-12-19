@@ -1,0 +1,8 @@
+{
+  "name": "@active-page/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  }
+}

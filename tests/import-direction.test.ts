@@ -1,5 +1,5 @@
-// Import-direction guard (docs/architecture/layers.md): Interface → Agent →
-// Engine, each of the three → shared, shared → nothing from the chain.
+// Import-direction guard: UI → Interface → Agent → Engine, all → shared,
+// shared → nothing from the chain.
 // Any upward or shared→chain specifier is reported with file + specifier.
 import { describe, it, expect } from "bun:test";
 import { readdirSync, readFileSync } from "node:fs";
@@ -12,6 +12,7 @@ const packages_root = join(repo_root, "packages");
 // dependencies are always allowed; a package missing from this map that
 // imports across a boundary is a violation).
 const allowed_imports: Record<string, string[]> = {
+  "@active-page/ui": ["@active-page/interface", "@active-page/shared"],
   "@active-page/interface": ["@active-page/agent", "@active-page/engine", "@active-page/shared"],
   "@active-page/agent": ["@active-page/engine", "@active-page/shared"],
   "@active-page/engine": ["@active-page/shared"],
@@ -106,7 +107,7 @@ function checkSpecifier(
 }
 
 describe("import direction", () => {
-  it("allows only Interface → Agent → Engine → shared", () => {
+  it("allows only UI → Interface → Agent → Engine → shared", () => {
     const violations: Violation[] = [];
     for (const file of source_files) {
       const own = packageOf(file);
