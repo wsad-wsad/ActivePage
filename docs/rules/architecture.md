@@ -30,7 +30,6 @@ Rules for writing and maintaining architectural docs `architecture/`
 
 ## Style
 
-- Mark planned items as planned. Never describe them as existing.
 - Link to another page instead of repeating it.
 
 ## for ai

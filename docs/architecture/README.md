@@ -24,4 +24,19 @@ Imports only go down the diagram. `shared` is the leaf: any layer may import it,
 | Engine | Provider calls and message translation. |
 | shared | Leaf contracts and policies. Currently errors and config. |
 
-Only `shared` has implemented code today. The other layer packages are placeholders. Layer pages and cross-layer topics will be linked here as they are written.
+Only `shared` has implemented code today. The other layer packages are placeholders. Engine has the chat contract in `packages/Engine/schema/chat.ts`; its runtime is planned.
+
+## Layer pages
+
+- [UI](ui/README.md): presentation, planned reading view.
+- [Interface](interface/README.md): headless app logic, state, triggers, scheduling.
+- [Agent](agent/README.md): model orchestration, planned pass-through chat.
+- [Engine](engine/README.md): provider calls, message translation.
+- [shared](shared/README.md): leaf contracts and policies.
+
+## Cross-layer topics
+
+- [Error handling](error-handling.md): error policy, catalog, carriers, retry.
+- [Config startup](startup.md): bootstrap sequence and backup states.
+- [Chat flow](chat.md): chat sequence and contract.
+- [Reading loop](reading-loop.md): planned reading and recall sequence.
